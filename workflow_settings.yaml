@@ -1,0 +1,5 @@
+dataformCoreVersion: 3.0.47
+defaultProject: rlapin-csr-project
+defaultLocation: us-central1
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
